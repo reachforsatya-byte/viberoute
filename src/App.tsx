@@ -542,20 +542,7 @@ export default function App() {
         >
           <span>VIBEROUTE — LESS CHAT • MORE TRAVEL</span>
           <span className={isDark ? 'text-[#EFC88B]' : 'text-[#141210]'}>
-            DESIGNED &amp; BUILT BY{' '}
-            // Munnaadi irukura code (example):
-DESIGNED & BUILT BY{" "}
-<a
-  href="https://satyendra-portfolio-gmg7.vercel.app"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="text-orange-600 underline ..."
->
-  SATYA
-</a>
-
-// Ippadi mathunga (plain text):
-DESIGNED & BUILT BY <span>SATYA</span>
+          DESIGNED & BUILT BY <span>SATYA</span>
           </span>
         </div>
       </footer>
